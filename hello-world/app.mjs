@@ -11,14 +11,14 @@
  * 
  */
 
+// Taylor Malquist - IS 531 SAM Lab
 export const lambdaHandler = async (event, context) => {
     const response = {
       statusCode: 200,
       body: JSON.stringify({
-        message: 'hello from Taylor - sam sync!',
+        message: 'hello from Taylor - canary v2!',
       })
     };
 
     return response;
   };
-  

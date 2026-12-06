@@ -16,7 +16,7 @@ export const lambdaHandler = async (event, context) => {
     const response = {
       statusCode: 200,
       body: JSON.stringify({
-        message: 'hello from Taylor - canary v2!',
+        message: 'hello from Taylor - canary v3!',
       })
     };
 
